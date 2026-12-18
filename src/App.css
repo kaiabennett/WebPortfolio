@@ -955,6 +955,16 @@
     font-size: 18px;
   }
 
+  .home-banner {
+    grid-template-columns: 1fr;
+    min-height: 220px;
+  }
+
+  .home-banner__footer {
+    align-items: flex-start;
+    text-align: left;
+  }
+
   .highlight-grid,
   .cg-grid,
   .archive-grid {
@@ -973,6 +983,28 @@
   .reel-page__intro > p:last-child,
   .project-page__header > p:last-child {
     margin: 0;
+  }
+
+  .painting-row {
+    grid-template-columns: 1fr !important;
+  }
+
+  .painting-lightbox {
+    padding: 16px;
+  }
+
+  .painting-lightbox__back {
+    top: 16px;
+    left: 16px;
+  }
+
+  .painting-lightbox__meta {
+    bottom: 16px;
+    max-width: calc(100% - 32px);
+  }
+
+  .painting-lightbox__image img {
+    max-height: calc(100svh - 150px);
   }
 
   .painting-grid {
